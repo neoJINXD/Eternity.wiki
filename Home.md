@@ -6,6 +6,8 @@ PEP 8 (pycodestyle) style => https://pypi.org/project/pycodestyle/
 
 LaTeX for Documentation
 
+
+Distribution of functions:
 1. sin(x) XOR cos(x) ->                  @Anik Patel 
 2. 10x XOR πx ->                         @cptt 
 3. loge(x) = ln(x) XOR log10(x) -> ->    @Emanuel Sharma 
