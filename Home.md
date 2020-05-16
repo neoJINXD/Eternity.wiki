@@ -1,7 +1,9 @@
 Welcome to the Eternity wiki!
 
 Using Python 3.8.3
+
 PEP 8 (pycodestyle) style => https://pypi.org/project/pycodestyle/
+
 LaTeX for Documentation
 
 1. sin(x) XOR cos(x) ->                  @Anik Patel 
