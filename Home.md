@@ -10,8 +10,18 @@ Using Python 3.8.3 for the math and Electron and Node to serve a UI
 LaTeX for Documentation
 
 ---
+### Current Roles
 
-Distribution of functions:
+@Clement Potteck:
+@Emanuel Sharma:
+@Swati Pareek:
+@Hong Phuc Nguyen:
+@Avnish Patel:
+@Tara Seal: 
+
+
+---
+### Distribution of functions:
 1. sin(x) XOR cos(x) ->                  @Anik Patel 
 2. 10x XOR πx ->                         @Clement Potteck 
 3. loge(x) = ln(x) XOR log10(x) -> ->    @Emanuel Sharma 
