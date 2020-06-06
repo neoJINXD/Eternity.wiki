@@ -11,13 +11,14 @@ LaTeX for Documentation
 
 ---
 ### Current Roles
-
-@Clement Potteck:
-@Emanuel Sharma:
-@Swati Pareek:
-@Hong Phuc Nguyen:
-@Avnish Patel:
-@Tara Seal: 
+On top of respective contributions to function code, personas and use cases, the following roles were assigned:
+* Anik Patel: Github Admin, UI & Parsing
+* Clement Potteck: Presenter & Documentation
+* Emanuel Sharma: Algorithms Optimization
+* Swati Pareek: Planning & Meeting Facilitator
+* Hong Phuc Nguyen: UI & Parsing
+* Avnish Patel: Algorithms Optimization
+* Tara Seal: Presenter & Meeting Facilitator
 
 
 ---
