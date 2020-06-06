@@ -11,7 +11,7 @@ LaTeX for Documentation
 
 ---
 ### Current Roles
-On top of respective contributions to function code, personas and use cases, the following roles were assigned:
+On top of respective contributions to function code, personas and use cases, the following roles were assigned according to our strengths:
 * Anik Patel: Github Admin, UI & Parsing
 * Clement Potteck: Presenter & Documentation
 * Emanuel Sharma: Algorithms Optimization
