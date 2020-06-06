@@ -3,11 +3,11 @@
 
 
 ### Tech Stack
-Using Python 3.8.3 for the math and Electron and Node to serve a UI
+Using Python 3.8.3 for the parsing calculations and Electron and Node to serve a UI.
 
-[PEP8 Style](https://www.python.org/dev/peps/pep-0008/) 
+[PEP8 Style](https://www.python.org/dev/peps/pep-0008/), using [flake8](https://flake8.pycqa.org/en/latest/) for linting.
 
-LaTeX for Documentation
+LaTeX for Deliverables.
 
 ---
 ### Current Roles
@@ -19,7 +19,6 @@ On top of respective contributions to function code, personas and use cases, the
 * Hong Phuc Nguyen: UI & Parsing
 * Avnish Patel: Algorithms Optimization
 * Tara Seal: Team Liasion, Presenter & Meeting Facilitator
-
 
 ---
 ### Distribution of functions:
