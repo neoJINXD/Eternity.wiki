@@ -25,7 +25,7 @@ On top of respective contributions to function code, personas and use cases, the
 ### Distribution of functions:
 1. sin(x) XOR cos(x) ->                  @Anik Patel 
 2. 10x XOR πx ->                         @Clement Potteck 
-3. loge(x) = ln(x) XOR log10(x) -> ->    @Emanuel Sharma 
+3. loge(x) = ln(x) XOR log10(x) ->       @Emanuel Sharma 
 4. ex XOR ax ->                          @Swati Pareek 
 5. MAD (Mean Absolute Deviation) ->      @Hong Phuc Nguyen
 6. σ (Standard Deviation)                N/A
