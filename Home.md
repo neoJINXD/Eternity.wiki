@@ -18,7 +18,7 @@ On top of respective contributions to function code, personas and use cases, the
 * Swati Pareek: Planning & Meeting Facilitator
 * Hong Phuc Nguyen: UI & Parsing
 * Avnish Patel: Algorithms Optimization
-* Tara Seal: Team Liasion, Presenter & Meeting Facilitator
+* Tara Seal: Team Liaison, Presenter & Meeting Facilitator
 
 ---
 ### Distribution of functions:
