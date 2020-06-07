@@ -17,3 +17,10 @@ From the skills matrix, secondary "resource" roles were also identified, highlig
 
 ## Meetings
 
+A weekly meeting schedule is strictly respected and hosted on Zoom. All formal meetings have an agenda and are timed, facilitated by the designated team member, and transcribed for record-keeping. 
+
+A typical team meeting will cover the following topics:
+* A general status update and reminder of next deadlines
+* A status update from each team member
+* A list of TODOs for the next deadline
+* A discussion on various technical topics, implementation and planning details
