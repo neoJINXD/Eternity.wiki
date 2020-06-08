@@ -10,7 +10,7 @@ Using Python 3.8.3 for the parsing calculations and Electron and Node to serve a
 LaTeX for Deliverables.
 
 ---
-### Current Roles
+### Current Roles (as of June 7, 2020)
 On top of respective contributions to function code, personas and use cases, the following roles were assigned according to our strengths:
 * Anik Patel: Github Admin, UI & Parsing
 * Clement Potteck: Presenter & Documentation
