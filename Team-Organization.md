@@ -5,7 +5,7 @@
 The roles identified for this project are the following:
 * **Back-end Development**: calculations, parsing, and other server-side logic
 * **Front-end Development**: User Interface and other client-side logic
-* **Planner**: identifying what needs to be done, making sure it is done on-time 
+* **Project Manager**: identifying what needs to be done and requirements are being met, making sure it is done on-time 
 * **Meeting Facilitator**: building a meeting agenda, facilitating and transcribing meetings
 * **Presenter**: preparing support material and presenting work to stakeholders
 * **Technical Writer**: writing clear and concise documentation and reports
