@@ -5,7 +5,7 @@
 ### Tech Stack
 Using Python 3.8.3 for the parsing calculations and Electron and Node to serve a UI.
 
-[PEP8 Style](https://www.python.org/dev/peps/pep-0008/), using [flake8](https://flake8.pycqa.org/en/latest/) for linting. Python [`unittest`](https://docs.python.org/3/library/unittest.html) for testing.
+[PEP8 Style](https://www.python.org/dev/peps/pep-0008/), using [flake8](https://flake8.pycqa.org/en/latest/) for linting. Python [`unittest`](https://docs.python.org/3/library/unittest.html) for testing and [coverage](https://coverage.readthedocs.io/en/coverage-5.2/) for code coverage.
 
 LaTeX for Deliverables.
 
