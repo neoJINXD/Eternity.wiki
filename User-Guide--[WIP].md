@@ -1,8 +1,20 @@
 # How to run the calculator
 
+See [README.md](https://github.com/neoJINXD/Eternity#how-to-run)
+
 # User Interface (How toggles work)
 
 # Supported Functions
+
+## Exponents & Logarithms
+
+## Trigonometry
+
+## Statistics
+
+### std
+
+### mad
 
 # Supported Input Methods (How to enter a function in the calculator)
 
