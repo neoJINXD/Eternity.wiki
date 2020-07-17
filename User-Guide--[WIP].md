@@ -1,4 +1,4 @@
-# Running the calculator
+# How to run the calculator
 
 # User Interface
 
@@ -6,4 +6,4 @@
 
 # Supported Input Methods
 
-# Errors
+# Error Descriptions and Meanings
