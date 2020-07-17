@@ -4,6 +4,8 @@ See [README.md](https://github.com/neoJINXD/Eternity#how-to-run)
 
 # User Interface (How toggles work)
 
+## Calculation History
+
 # Supported Functions
 
 ## Exponents & Logarithms
