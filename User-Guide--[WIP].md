@@ -18,10 +18,14 @@
 
 ## Parsing Error
 
+The input expression is malformed, or uses characters that are not supported.
+
 ## Input Error
+
+A given value is not in the domain of the selected function.
 
 ## Arithmetic Error
 
-
+The input expression results in an arithmetic error, such as division by 0.
 
 
