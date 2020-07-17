@@ -6,6 +6,14 @@
 
 # Supported Input Methods (How to enter a function in the calculator)
 
+## UI Buttons
+
+## Keyboard Input
+
+## Clipboard
+
+## Speech
+
 # Error Descriptions and Meanings
 
 ## Parsing Error
