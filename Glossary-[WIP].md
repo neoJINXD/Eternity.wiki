@@ -1,5 +1,6 @@
 * Back-End: The server side of an application hidden from the user [[ref](https://www.geeksforgeeks.org/frontend-vs-backend/)]
 * Backus-Naur Form(BNF): A set of rules for the syntax of a programming language [[ref](https://en.wikipedia.org/wiki/Backus-Naur_form)]
+* Code Coverage: TODO
 * Context-free Grammar(CFG): A finite set of grammar rules [[ref](https://en.wikipedia.org/wiki/Context-free_grammar)]
 * Electron: A JavaScript framework that allows building of cross platform applications with webtechnologies [[ref](https://github.com/electron/electron)]
 * Exponent: A number which indicates how many times the base of an exponent gets multiplied
